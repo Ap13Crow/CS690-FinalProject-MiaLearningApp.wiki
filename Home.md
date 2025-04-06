@@ -163,7 +163,7 @@ Mia reviews this summary to plan her next study session (she might decide, for e
 * Relevant Non-Functional Requirements
   * [NFR1 – Usability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/22)
   * [NRF2 - Performance](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/23)
-  * [NFR4 – Portability] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/25)
+  * [NFR4 – Portability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/25)
   * [NFR5 – Maintainability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/26)
 
 *** 

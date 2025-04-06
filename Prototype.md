@@ -31,4 +31,6 @@ ModuleItems(Subclasses):
 
 ![Domain Model-3](https://github.com/user-attachments/assets/a3284327-35bf-48be-b6c2-1bfe0078d757)
 
+## Activity diagrams
+
 

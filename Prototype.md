@@ -5,24 +5,30 @@
 ***
 
 ## Domain model (Main Classes)
-
-* Note
-  * Properties: Id, Title, Content, Tags (List), CreatedDate, ModifiedDate
+* Learner
+  * Properties: ID(int), Name(string), Associated courses (List[number of courses(int), course(class), progress of course(int)])
 * Course
-  * Properties: Id, Name, Modules (List of Module)
-* Module
-  * Properties: Id, Title, IsCompleted
-* Quiz
-  * Properties: Id, Title, CourseId, QuizDate, Topics (List of Topic)
+  * Properties: ID(int), Name(string), Topics (List of Topics)
 * Topic
-  * Properties: Id, Title, AssociatedNotes (List of Note references), MasteryLevel
-* VocabularyItem
-  * Properties: Id, Word, Meaning, ExampleSentence, IsLearned
+  * Properties: ID(int), Name(string), Modules (Liste of Modules)
+* Module
+  * Properties: ID(int), IsCompleted(boolean), ModuleItems(list of Type(class))
+
+ModuleItems(Subclasses):
+* Quiz
+  * Properties: ID(int), Title, CourseId, QuizDate, 
+* Dictionary 
+  * Properties: ID(int), Vocabulary (list of words), Meaning, ExampleSentence, IsLearned
+* Note
+  * Properties: ID(int), Title, Content, Tags (List), CreatedDate, ModifiedDate
+
+(I assumed that a course has one or more topics divided into one or more modules. These modules have different types of items like quizzes, dictionaries, content, and associated notes.) 
+
 * DataStore
   * Methods: SaveData(), LoadData()
 * NoteManager, CourseManager, QuizManager, VocabularyManager
-  * Each responsible for adding, editing, deleting, and searching their entity.
+  * Each is responsible for adding, editing, deleting, and searching their entity.
 
-## Data structure
 
-![MiaLearningApp - Domain Model](https://github.com/user-attachments/assets/09afb9e4-29d3-4378-ae76-315d5589bbdc)
+![Domain Model-2](https://github.com/user-attachments/assets/37bd30e7-5184-4cfa-a818-f092c42eab20)
+

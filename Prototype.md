@@ -25,4 +25,4 @@
 
 ## Data structure
 
-![Data structure CS690 project](https://github.com/user-attachments/assets/a3175a85-a543-4faf-853c-875bb87fc7a4)
+![MiaLearningApp - Domain Model](https://github.com/user-attachments/assets/09afb9e4-29d3-4378-ae76-315d5589bbdc)

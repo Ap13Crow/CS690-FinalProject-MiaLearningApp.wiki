@@ -43,13 +43,13 @@ She saves the note into the system’s organized repository.
   * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
   * [FR4: Edit and Update Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/4).
   * [FR5: Link to External Resources](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/5)
-  * [FR20 – Data Persistence] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/20)
-  * [FR21 – Console User Interface Navigation] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/21)
+  * [FR20 – Data Persistence](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/20)
+  * [FR21 – Console User Interface Navigation](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/21)
 
 * Relevant Non-Functional Requirements
-  * [NFR1 – Usability] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/22)
-  * [NFR3 – Reliability & Data Integrity] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/24)
-  * [NFR5 – Maintainability] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/26)
+  * [NFR1 – Usability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/22)
+  * [NFR3 – Reliability & Data Integrity](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/24)
+  * [NFR5 – Maintainability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/26)
 
 
 ***
@@ -61,10 +61,18 @@ Mia initiates a search in the application (by keyword, tag, or topic).
 The system scans the stored notes for matches (e.g. she types “conjugation” or “Module X notes”).
 The relevant note or list of notes is displayed. Mia selects the desired note to view its details.
   * Outcome: Mia quickly locates the needed information without manually flipping through pages or files. This saves time (as opposed to the 10 minutes searching through a paper notebook in the scenario) and reduces frustration, allowing her to immediately use the information in her study or homework.
-  * Functional requirements:
-    * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
-    * [FR3: Search Functionality](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/3)
 
+* Relevant Functional Requirements
+  * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
+  * [FR3: Search Functionality](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/3)
+  * [FR20 – Data Persistence](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/20)
+  * [FR21 – Console User Interface Navigation](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/21)
+* Relevant Non-Functional Requirements
+  * [NFR1 – Usability](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/22)
+  * [NRF2 - Performance](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/23)
+  * [NFR3 – Reliability & Data Integrity](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/24)
+
+***
 
 * UC3: Track Course Progress
   * Trigger: Mia wants to check or update her progress in a course (e.g. wondering whether she finished the “Functions” module in her programming class, or to mark that she completed a lesson). This could be prompted when she logs study time, finishes a module, or feels lost about where she left off.
@@ -74,6 +82,9 @@ She views a list of modules/lessons for that course, with indicators of completi
 If Mia has completed a module or lesson, she updates its status (e.g. marks “Functions” as completed). The system may also allow her to record the date of completion or any notes about it.
 The system updates the progress percentage or status for the course.
   * Outcome: Mia can clearly see which parts of each course are completed and what is still pending. She no longer feels lost in her courses – for instance, she can confirm that the “Functions” module is done and that she needs to start “Loops” next. This use case keeps her learning on track and prevents confusion about her last learning activities.
+
+***
+
 * UC4: Prepare for an Upcoming Quiz
   * Trigger: Mia learns of an upcoming assessment (for example, a marketing quiz notification she receives, listing topics, or her own knowledge that a quiz is next week). Concerned about what to study, she turns to the app to help organize her review.
   * Actions:
@@ -82,6 +93,9 @@ The app displays the quiz topics and allows Mia to link or note which of her sto
 For each topic, Mia assesses her confidence or mastery. The system lets her mark topics as “mastered” or “needs review” (or perhaps on a scale). For example, she might mark “Topic A – mastered, Topic B – needs work.”
 Mia can then review the “needs review” topics by quickly accessing the associated notes or maybe writing a quick summary of what she needs to revisit. The system might also present a consolidated review list of those weaker topics.
   * Outcome: Mia has a clear study plan for her quiz. She knows which topics she is strong in and which require more study. All relevant notes for the quiz are gathered in one place in the app, so she doesn’t have to dig through different notebooks. By the time the quiz arrives, Mia can focus on the areas that need work, increasing her confidence and preparedness.
+
+***
+
 * UC5: Manage Spanish Vocabulary List
   * Trigger: When learning Spanish, Mia comes across new vocabulary (e.g. during lunch with Carla she learns a new word, or while studying she encounters unfamiliar terms). She decides to record these new words so she can practice and remember them.
   * Actions:
@@ -90,6 +104,9 @@ She adds a new vocabulary entry by inputting the Spanish word and its English me
 Over time, the vocabulary list grows. Mia can use the app to review the list – for example, view all words or quiz herself. The app might allow sorting or filtering words (e.g. by date added or by “known/unknown”).
 If Mia reviews words, she can mark certain words as “learned” after she feels comfortable with them. The system might then remove them from the active review list or mark them differently.
   * Outcome: Mia maintains a dedicated, uncluttered list of new Spanish words within the app. This makes weekly reviews (as Carla suggested) feasible – she can easily pull up all her recently added words and test herself. Over time, this systematic vocabulary practice helps her retain new language knowledge, something she couldn’t do effectively when all notes were cluttered in a general notebook.
+
+***
+
 * UC6: View Overall Learning Dashboard
   * Trigger: Anytime Mia wants a big-picture view of her learning (for instance, at the end of the day or week), she can request an overview. Feeling overwhelmed by juggling tasks, she might use this feature to regain a sense of control.
   * Actions:

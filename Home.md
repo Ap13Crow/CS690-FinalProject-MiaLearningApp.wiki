@@ -36,9 +36,23 @@ Mia opens the application and chooses to add a new note.
 She enters or pastes the note content (text, or a reference to an external resource) and optionally tags it with a course or topic (e.g. “Marketing – Social Media Strategies” or “Spanish – Verb Conjugation”).
 She saves the note into the system’s organized repository.
   * Outcome: The new note is stored in a single, centralized location within the app, categorized by subject or topic. Mia’s study material is now consolidated, making it easier to find later instead of being lost in notebooks or random files.
-  * Functional requirements:
-    * [FR1: Centralized Note Storage ](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/1) 
 
+
+* Relevant Functional Requirements
+  * [FR1: Centralized Note Storage ](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/1) 
+  * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
+  * [FR4: Edit and Update Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/4).
+  * [FR5: Link to External Resources](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/5)
+  * FR20 – Data Persistence: Ensures the note is saved/loaded properly.
+  * FR21 – Console User Interface Navigation: Provides the menu flow for creating notes.
+
+* Relevant Non-Functional Requirements
+  * NFR1 – Usability: Straightforward console prompts for adding/editing notes.
+  * NFR3 – Reliability & Data Integrity: Prevent losing or corrupting notes.
+  * NFR5 – Maintainability: Easy to enhance or modify note-handling features.
+
+
+***
 
 * UC2: Search for a Note (Quick Retrieval)
   * Trigger: Mia needs to quickly find specific information from her notes (for example, the Spanish verb conjugation chart she recalled, or notes on a marketing topic for the upcoming quiz).
@@ -50,7 +64,6 @@ The relevant note or list of notes is displayed. Mia selects the desired note to
   * Functional requirements:
     * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
     * [FR3: Search Functionality](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/3)
-
 
 
 * UC3: Track Course Progress

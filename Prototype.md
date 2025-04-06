@@ -4,7 +4,7 @@
 
 ***
 
-## Main Classes
+## Domain model (Main Classes)
 
 * Note
   * Properties: Id, Title, Content, Tags (List), CreatedDate, ModifiedDate

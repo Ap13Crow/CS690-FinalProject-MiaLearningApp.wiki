@@ -4,7 +4,9 @@
 
 ***
 
-## Main Classes:
+## Main Classes
+![Data structure CS690 project](https://github.com/user-attachments/assets/a3175a85-a543-4faf-853c-875bb87fc7a4)
+
 
 * Note
   * Properties: Id, Title, Content, Tags (List), CreatedDate, ModifiedDate

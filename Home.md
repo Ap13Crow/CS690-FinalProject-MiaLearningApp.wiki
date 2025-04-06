@@ -83,6 +83,19 @@ If Mia has completed a module or lesson, she updates its status (e.g. marks “F
 The system updates the progress percentage or status for the course.
   * Outcome: Mia can clearly see which parts of each course are completed and what is still pending. She no longer feels lost in her courses – for instance, she can confirm that the “Functions” module is done and that she needs to start “Loops” next. This use case keeps her learning on track and prevents confusion about her last learning activities.
 
+* Relevant Functional Requirements
+  * FR6 – Course & Module Setup: Define the courses and their modules/lessons.
+  * FR7 – Mark Lesson Completion: Update status upon finishing a lesson.
+  * FR8 – View Progress Status: Display how far Mia has progressed.
+  * FR9 – Multiple Course Management: Support multiple subjects.
+  * FR20 – Data Persistence: Save progress info for future sessions.
+  * FR21 – Console User Interface Navigation: Menus to add/view/update course progress.
+* Relevant Non-Functional Requirements
+  * NFR1 – Usability: Simple, logical steps to mark completion and see progress.
+  * NFR3 – Reliability: Safeguard updated progress from data corruption.
+  * NFR4 – Portability: Must run on Mia’s platform of choice (Windows, Mac, etc.).
+  * NFR5 – Maintainability: Straightforward to add more courses or modules in the future.
+
 ***
 
 * UC4: Prepare for an Upcoming Quiz
@@ -93,6 +106,20 @@ The app displays the quiz topics and allows Mia to link or note which of her sto
 For each topic, Mia assesses her confidence or mastery. The system lets her mark topics as “mastered” or “needs review” (or perhaps on a scale). For example, she might mark “Topic A – mastered, Topic B – needs work.”
 Mia can then review the “needs review” topics by quickly accessing the associated notes or maybe writing a quick summary of what she needs to revisit. The system might also present a consolidated review list of those weaker topics.
   * Outcome: Mia has a clear study plan for her quiz. She knows which topics she is strong in and which require more study. All relevant notes for the quiz are gathered in one place in the app, so she doesn’t have to dig through different notebooks. By the time the quiz arrives, Mia can focus on the areas that need work, increasing her confidence and preparedness.
+
+* Relevant Functional Requirements
+  * FR10 – Quiz Details Entry: Store quiz name, date, covered topics.
+  * FR11 – Associate Notes with Topics: Link relevant notes to each quiz topic.
+  * FR12 – Mastery Marking: Mark topics as “mastered” or “needs review.”
+  * FR13 – Review Weak Topics: Quickly see only the items needing more study.
+  * FR14 – Quiz Reminder/Overview: Show upcoming quizzes and readiness.
+  * FR20 – Data Persistence: Keep quiz info and mastery states consistent.
+  * FR21 – Console User Interface Navigation: Menus for creating/editing quiz entries.
+* Relevant Non-Functional Requirements
+  * NFR1 – Usability: Easy to set up quizzes, link notes, and see readiness.
+  * NFR2 – Performance: Accessing and filtering quiz topics must be snappy.
+  * NFR3 – Reliability: No data loss in marking mastery or linking notes.
+  * NFR5 – Maintainability: Ability to extend quiz functionality (e.g., practice tests) later.
 
 ***
 
@@ -105,6 +132,19 @@ Over time, the vocabulary list grows. Mia can use the app to review the list –
 If Mia reviews words, she can mark certain words as “learned” after she feels comfortable with them. The system might then remove them from the active review list or mark them differently.
   * Outcome: Mia maintains a dedicated, uncluttered list of new Spanish words within the app. This makes weekly reviews (as Carla suggested) feasible – she can easily pull up all her recently added words and test herself. Over time, this systematic vocabulary practice helps her retain new language knowledge, something she couldn’t do effectively when all notes were cluttered in a general notebook.
 
+* Relevant Functional Requirements
+  * FR15 – Add Vocabulary Item: Input word, translation, and optional notes.
+  * FR16 – Review Vocabulary List: Display all words or filter them.
+  * FR17 – Mark Vocabulary Mastery: Track which words are “learned.”
+  * FR18 – Practice/Quiz Mode for Vocab (Optional): Flashcard-style or other testing.
+  * FR20 – Data Persistence: Preserve all vocabulary data across sessions.
+  * FR21 – Console User Interface Navigation: Provide a menu for vocabulary features.
+* Relevant Non-Functional Requirements
+  * NFR1 – Usability: Simple interface to add/review words.
+  * NFR2 – Performance: Must handle potentially large vocab sets.
+  * NFR3 – Reliability: Must not lose data if the app closes unexpectedly.
+  * NFR6 – Console UI Constraints: Make reviewing large lists user-friendly in a text-based format.
+
 ***
 
 * UC6: View Overall Learning Dashboard
@@ -115,6 +155,18 @@ The system displays an overview of her study data, including each active course 
 It might highlight items needing attention, e.g. “Marketing Quiz on Friday – 2 topics need review” or “Spanish: 5 new words to review this week.”
 Mia reviews this summary to plan her next study session (she might decide, for example, to spend the evening reviewing the two weak topics for the quiz, and schedule a vocabulary review for the weekend).
   * Outcome: Mia gets a consolidated snapshot of her learning progress and upcoming obligations. This reduces anxiety by making her workload transparent. She can prioritize tasks effectively (deciding what to study next) because the app surfaces the critical information (like unfinished modules or impending quizzes) in one place.
+
+* Relevant Functional Requirements
+  * FR19 – Overall Dashboard View: Summarize progress, upcoming quizzes, vocabulary status, etc.
+  * FR20 – Data Persistence: Must retrieve stored data for display.
+  * FR21 – Console User Interface Navigation: Menu option to show the dashboard.
+* Relevant Non-Functional Requirements
+  * NFR1 – Usability: Clear visual grouping of progress, quizzes, and vocab.
+  * NFR2 – Performance: Dashboard updates quickly even if data is large.
+  * NFR4 – Portability: Dashboard must run on any .NET 8-compatible system.
+  * NFR5 – Maintainability: Easy to add new metrics or sections to the dashboard in future.
+
+*** 
 
 ## Constraints and Design Considerations
 

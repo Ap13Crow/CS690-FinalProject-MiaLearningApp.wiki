@@ -1,6 +1,6 @@
 Welcome to the CS690-FinalProject-MiaLearningApp wiki!
 
-## High-level business requirement
+## Business requirement
 
 _Provide a unified tool that helps learners like Mia track multiple courses, organize study materials, plan tasks or quizzes, and gauge their mastery of each topic._
 

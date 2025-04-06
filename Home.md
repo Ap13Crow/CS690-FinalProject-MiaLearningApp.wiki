@@ -36,6 +36,9 @@ Mia opens the application and chooses to add a new note.
 She enters or pastes the note content (text, or a reference to an external resource) and optionally tags it with a course or topic (e.g. “Marketing – Social Media Strategies” or “Spanish – Verb Conjugation”).
 She saves the note into the system’s organized repository.
   * Outcome: The new note is stored in a single, centralized location within the app, categorized by subject or topic. Mia’s study material is now consolidated, making it easier to find later instead of being lost in notebooks or random files.
+  * Functional requirements:
+    * [FR1: Centralized Note Storage ](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/1) 
+
 
 * UC2: Search for a Note (Quick Retrieval)
   * Trigger: Mia needs to quickly find specific information from her notes (for example, the Spanish verb conjugation chart she recalled, or notes on a marketing topic for the upcoming quiz).
@@ -44,6 +47,12 @@ Mia initiates a search in the application (by keyword, tag, or topic).
 The system scans the stored notes for matches (e.g. she types “conjugation” or “Module X notes”).
 The relevant note or list of notes is displayed. Mia selects the desired note to view its details.
   * Outcome: Mia quickly locates the needed information without manually flipping through pages or files. This saves time (as opposed to the 10 minutes searching through a paper notebook in the scenario) and reduces frustration, allowing her to immediately use the information in her study or homework.
+  * Functional requirements:
+    * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
+    * [FR3: Search Functionality](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/3)
+
+
+
 * UC3: Track Course Progress
   * Trigger: Mia wants to check or update her progress in a course (e.g. wondering whether she finished the “Functions” module in her programming class, or to mark that she completed a lesson). This could be prompted when she logs study time, finishes a module, or feels lost about where she left off.
   * Actions:

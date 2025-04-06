@@ -43,13 +43,13 @@ She saves the note into the system’s organized repository.
   * [FR2: Categorization/Tagging](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/2)
   * [FR4: Edit and Update Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/4).
   * [FR5: Link to External Resources](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/5)
-  * FR20 – Data Persistence: Ensures the note is saved/loaded properly.
-  * FR21 – Console User Interface Navigation: Provides the menu flow for creating notes.
+  * [FR20 – Data Persistence] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/20)
+  * [FR21 – Console User Interface Navigation] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/21)
 
 * Relevant Non-Functional Requirements
-  * NFR1 – Usability: Straightforward console prompts for adding/editing notes.
-  * NFR3 – Reliability & Data Integrity: Prevent losing or corrupting notes.
-  * NFR5 – Maintainability: Easy to enhance or modify note-handling features.
+  * [NFR1 – Usability] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/22)
+  * [NFR3 – Reliability & Data Integrity] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/24)
+  * [NFR5 – Maintainability] (https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues/26)
 
 
 ***

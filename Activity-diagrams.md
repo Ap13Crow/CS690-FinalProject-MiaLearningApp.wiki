@@ -12,7 +12,7 @@
 
 ## UC4: Prepare for an Upcoming Quiz
 
-<img src="" width="400" height="800">
+<img src="https://github.com/user-attachments/assets/a110913d-58bd-4ff2-a214-3a4ddb3b18e4" width="400" height="800">
 
 ## UC5: Manage Spanish Vocabulary List
 

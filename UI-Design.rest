@@ -43,7 +43,7 @@ Example of "Add a New Course/Goal":
 +--------------------------------------------------+
 | Mia Learning Tracker - Add Course                |
 +--------------------------------------------------+
-|  Enter the name of the new course/goal:         |
+|  Enter the name of the new course/goal:         `[[https://github.com/user-attachments/assets/21278002-57c2-4b49-a621-fa2336f504b6]]` |
 |  (e.g. "Photography Basics")                     |
 |                                                  |
 +--------------------------------------------------+

@@ -63,3 +63,154 @@ Mia reviews the list. If this was specifically for quiz prep, she now knows whic
 
 
 ## Use case 6
+
+1) Precision Review of Existing Activity Diagrams
+
+Use Case 1 – Add a New Course/Goal
+Main Points to Retain or Clarify:
+
+Trigger: Mia selects “Add New Course” from the main menu.
+Flow:
+System prompts for course details (title, category, etc.).
+Mia enters course info.
+[Decision: Valid Course Info?]
+If valid and not duplicate: create course record (FR6: Course & Module Setup).
+If invalid or duplicate: show error; user can retry or cancel.
+System confirms success, updates data storage (FR20).
+End – Mia’s course is now in the system.
+Review Suggestions:
+
+Show error path or cancel path clearly in the diagram (e.g., an alternate flow from the decision node back to the input step).
+Emphasize that the system writes the new course to persistent storage (FR20).
+Ensure the diagram mentions the final acknowledgement to the user.
+Use Case 2 – Update Progress in a Course (Mark Topics as Completed)
+Main Points to Retain or Clarify:
+
+Trigger: Mia chooses “Update Progress” from the menu and selects a course.
+Flow:
+System displays topics/modules for the chosen course (FR6, FR8).
+Mia selects which topic(s) to mark complete (FR7).
+System updates the topic status in data store (FR20).
+[Decision: Is course fully completed?]
+If yes: mark course as finished; optionally display a message (FR9: multiple course management).
+If no: keep partial progress.
+System confirms updated progress to Mia.
+End – Progress data is current.
+Review Suggestions:
+
+Consider explicitly showing a loop if Mia wants to mark multiple topics in one go.
+Make the “fully completed” check an explicit decision node with a path that might set “Course Completed” status.
+Confirm data is written to persistent storage (FR20).
+Use Case 3 – Add a Study Note or Resource
+Main Points to Retain or Clarify:
+
+Trigger: Mia selects “Add Note” and optionally picks a course or topic to categorize it (FR2).
+Flow:
+System prompts for note details (title, content/link).
+Mia enters note data; optionally tags or references external resources (FR5).
+[Decision: Valid Input?]
+If valid: system saves note, updates data store (FR1, FR20).
+If invalid: system alerts, re-prompt or cancel.
+System confirms success.
+End – Note is categorized and stored.
+Review Suggestions:
+
+If the user chooses an existing course or a general note, confirm it is depicted in the diagram.
+Possibly show a sub-action for associating the note with multiple tags if relevant (FR2).
+Emphasize the persistence step (FR20).
+Use Case 4 – View Progress Summary / Identify Focus Topics
+Main Points to Retain or Clarify:
+
+Trigger: Mia selects “View Course Summary” (e.g., for quiz prep).
+Flow:
+Mia picks the course of interest (FR21: UI navigation).
+System compiles progress data (topics completed vs. total, or mastery level).
+System displays the summary (e.g., “3 of 5 modules completed. 2 still need review.”).
+Mia sees which topics are incomplete/weak (FR8).
+End – She can decide next steps.
+Review Suggestions:
+
+Keep it simple as a “view” use case but show the data retrieval step (pulling from whichever data store tracks progress).
+If you want a decision node for “User takes further action or leaves,” reflect that optional path.
+2) New Activity Diagrams for Use Cases 5 and 6
+
+Below are text-based UML-style activity diagrams. (You can later convert them into graphical UML if desired.)
+
+Use Case 5 – Manage Spanish Vocabulary List
+Brief Description:
+Mia wants to add new Spanish words, review existing vocabulary, or mark words as learned.
+
+Key Functional Requirements:
+
+FR15: Add Vocabulary Item
+FR16: Review Vocabulary List
+FR17: Mark Vocabulary Mastery
+FR18: Practice/Quiz Mode for Vocabulary
+FR20: Data Persistence
+FR21: Console User Interface Navigation
+Activity Diagram (Textual):
+
+@startuml
+(*) --> "Mia selects 'Manage Spanish Vocab' from main menu"
+
+if "Action? [Add New Word or Review Existing?]" then
+  -->[Add New Word] "System prompts for Spanish word + meaning"
+  --> "Mia enters word details (FR15)"
+  --> "System validates input"
+  -->[Valid?] "System saves new vocab item; sets status='unlearned' (FR20)"
+  --> "System confirms success"
+  -right-> (Join)
+
+else
+  -->[Review Existing] "System retrieves vocab list (FR16)"
+  --> "System displays words + statuses"
+  --> "Mia chooses word(s) to update status or mark learned (FR17)"
+  --> "System updates data store with new status (FR20)"
+  --> "System confirms update"
+  -left-> (Join)
+endif
+
+(Join) --> "Mia optionally enters 'practice mode' (FR18)" 
+--> "If chosen, system guides practice session (e.g., self-quiz) [Optional sub-flow]"
+--> (*)
+@enduml
+Explanation/Highlights:
+
+The main decision is whether Mia wants to add a new vocabulary item or review/update existing words.
+For add, the system prompts for Spanish word, meaning, optional notes.
+For review, the system fetches the existing list, and Mia can mark items as “learned” or update them.
+An optional sub-flow for “practice mode” can appear after reviewing.
+Use Case 6 – View Overall Learning Dashboard
+Brief Description:
+Mia wants a big-picture view of all courses, upcoming quizzes, and Spanish vocab stats in one place.
+
+Key Functional Requirements:
+
+FR19: Overall Dashboard View
+FR20: Data Persistence (the underlying data from multiple areas)
+FR21: Console User Interface Navigation
+Activity Diagram (Textual):
+
+@startuml
+(*) --> "Mia selects 'View Dashboard' from main menu (FR21)"
+
+--> "System gathers data from multiple sources:"
+-> "1) Course progress (FR8, FR9) - e.g., which modules are complete."
+-> "2) Upcoming quizzes (FR10, FR14)."
+-> "3) Spanish vocabulary status (FR15-17)."
+
+--> "System compiles a consolidated snapshot (FR19)"
+--> "System displays Dashboard to Mia"
+
+if "User sees 'items needing attention'?" then
+  -->[Yes] "Mia may jump to a specific section (e.g. quiz detail, or vocabulary) to take action"
+  --> (*)
+else
+  -->[No] (*)
+endif
+@enduml
+Explanation/Highlights:
+
+The system collects relevant data (progress on each course, quiz deadlines, count of new or “unlearned” vocab items, etc.).
+Mia sees it in a single overview (FR19).
+If she decides to act on any highlighted item, she transitions to that sub-feature (e.g., “Review Quiz,” “Manage Vocab,” “Update Course Progress”). Otherwise, she can exit.

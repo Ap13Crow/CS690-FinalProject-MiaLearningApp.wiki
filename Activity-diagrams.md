@@ -8,7 +8,7 @@
 
 ## UC3: Track Course Progress
 
-<img src="" width="400" height="800">
+<img src="https://github.com/user-attachments/assets/80124425-cc94-432c-97fb-d1a87ca37d28" width="400" height="800">
 
 ## UC4: Prepare for an Upcoming Quiz
 

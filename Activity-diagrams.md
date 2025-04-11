@@ -16,7 +16,7 @@
 
 ## UC5: Manage Spanish Vocabulary List
 
-<img src="" width="400" height="800">
+<img src="https://github.com/user-attachments/assets/8c11455e-bc86-45c2-946f-c15cc4602320" width="400" height="800">
 
 ## UC6: View Overall Learning Dashboard
 

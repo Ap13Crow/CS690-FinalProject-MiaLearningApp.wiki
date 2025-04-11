@@ -1,6 +1,23 @@
 ## UC1: Record a New Note or Resource
 
-![Use case 1 Mia App-2025-04-11-175740](https://github.com/user-attachments/assets/314230c3-c92b-4608-8ac3-a1afa4c01f1c)
-
 <img src="https://github.com/user-attachments/assets/314230c3-c92b-4608-8ac3-a1afa4c01f1c" width="400" height="800">
 
+## UC2: Search for a Note (Quick Retrieval)
+
+<img src="https://github.com/user-attachments/assets/dac5d0a4-bf02-4d63-88c1-a27eb4ce0f95" width="400" height="800">
+
+## UC3: Track Course Progress
+
+<img src="" width="400" height="800">
+
+## UC4: Prepare for an Upcoming Quiz
+
+<img src="" width="400" height="800">
+
+## UC5: Manage Spanish Vocabulary List
+
+<img src="" width="400" height="800">
+
+## UC6: View Overall Learning Dashboard
+
+<img src="" width="400" height="800">

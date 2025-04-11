@@ -20,4 +20,4 @@
 
 ## UC6: View Overall Learning Dashboard
 
-<img src="" width="400" height="800">
+<img src="https://github.com/user-attachments/assets/f06bb11b-dbc2-4e06-98e5-e61947a237bf" width="400" height="800">

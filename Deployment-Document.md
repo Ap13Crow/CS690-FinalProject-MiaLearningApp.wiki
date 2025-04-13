@@ -19,19 +19,21 @@
 `dotnet --list-runtimes`
 Look for .NETCoreApp 8.0 in the list.
 * If you provided a self-contained deployment, the runtime is included, so no extra install is required.
-Launch Instructions
 
-Open a Terminal/Command Prompt
-Navigate to the directory where you extracted MiaLearningApp.dll and other files. For example:
-cd /path/to/MiaLearningApp
-Launch via CLI
-Run the app with:
-dotnet MiaLearningApp.dll
-On Windows, you can also double-click the .exe if you published an executable. On macOS/Linux, you might need to mark the file as executable (e.g., chmod +x MiaLearningApp if self-contained).
-Note: If a shortcut (MiaLearningApp.exe on Windows, or a shell script on Unix) is provided, ensure it’s located in the same directory with the other binaries. Launching from outside that directory might fail due to relative path issues.
-Follow Console Prompts
-The console app will open a main menu. Choose an option to begin using the MiaLearningApp features.
-Use Instructions
+## Launch Instructions
+
+1. Open a Terminal/Command Prompt
+* Navigate to the directory where you extracted MiaLearningApp.dll and other files. For example:
+`cd /path/to/MiaLearningApp`
+2. Launch via CLI
+* Run the app with:
+`dotnet MiaLearningApp.dll`
+* On Windows, you can also double-click the .exe if you published an executable. On macOS/Linux, you might need to mark the file as executable (e.g., chmod +x MiaLearningApp if self-contained).
+
+Note: _If a shortcut (MiaLearningApp.exe on Windows, or a shell script on Unix) is provided, ensure it’s located in the same directory with the other binaries. Launching from outside that directory might fail due to relative path issues._
+_Follow Console Prompts_
+_The console app will open a main menu. Choose an option to begin using the MiaLearningApp features._
+_Use Instructions_
 
 See the [Use Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/Deployment-Document/_edit#) page for details on course management, adding notes, managing vocabulary, and taking quizzes in the console UI.
 

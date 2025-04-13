@@ -30,14 +30,3 @@ Look for .NETCoreApp 8.0 in the list.
 `dotnet MiaLearningApp.dll`
 * On Windows, you can also double-click the .exe if you published an executable. On macOS/Linux, you might need to mark the file as executable (e.g., chmod +x MiaLearningApp if self-contained).
 
-Note: _If a shortcut (MiaLearningApp.exe on Windows, or a shell script on Unix) is provided, ensure it’s located in the same directory with the other binaries. Launching from outside that directory might fail due to relative path issues._
-_Follow Console Prompts_
-_The console app will open a main menu. Choose an option to begin using the MiaLearningApp features._
-_Use Instructions_
-
-See the [Use Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/Deployment-Document/_edit#) page for details on course management, adding notes, managing vocabulary, and taking quizzes in the console UI.
-
-Additional Notes
-If you’re publishing a self-contained package, the user does not need to install .NET 8.0. Instead, your publish folder contains all runtime libraries. The usage instructions remain the same, except the command might be ./MiaLearningApp on Linux/macOS or MiaLearningApp.exe on Windows.
-If you plan to deploy updates often, consider versioning the ZIP files (e.g., MiaLearningApp_v1.2.zip) so users can track which release they have.
-Feel free to tailor the above text for your wiki layout, add screenshots, or reformat headings. This structure covers typical deployment steps for a console-based .NET application.

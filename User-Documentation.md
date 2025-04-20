@@ -6,20 +6,20 @@ Welcome to the **Mia Learning App**! This console-based application helps users 
 
 ## Table of Contents
 
-1. [[Getting Started](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#getting-started)](#getting-started)  
-2. [[Main Menu Overview](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#main-menu-overview)](#main-menu-overview)  
-3. [[Managing Courses](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#managing-courses)](#managing-courses)  
-   - [[Adding a New Course](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-a-new-course)](#adding-a-new-course)  
-   - [[Viewing and Updating Course Progress](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-and-updating-course-progress)](#viewing-and-updating-course-progress)  
-4. [[Managing Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#managing-notes)](#managing-notes)  
-   - [[Adding a Note](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-a-note)](#adding-a-note)  
-   - [[Viewing or Searching Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-or-searching-notes)](#viewing-or-searching-notes)  
-5. [[Vocabulary Management](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#vocabulary-management)](#vocabulary-management)  
-   - [[Adding Vocabulary Entries](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-vocabulary-entries)](#adding-vocabulary-entries)  
-   - [[Viewing and Searching Vocabulary](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-and-searching-vocabulary)](#viewing-and-searching-vocabulary)  
-   - [[Taking Vocabulary Quizzes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#taking-vocabulary-quizzes)](#taking-vocabulary-quizzes)  
-6. [[Progress Summary (Dashboard)](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#progress-summary-dashboard)](#progress-summary-dashboard)  
-7. [[Troubleshooting & FAQs](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#troubleshooting--faqs)](#troubleshooting--faqs)
+1. [[Getting Started](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#getting-started)] 
+2. [[Main Menu Overview](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#main-menu-overview)]  
+3. [[Managing Courses](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#managing-courses)]  
+   - [[Adding a New Course](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-a-new-course)]  
+   - [[Viewing and Updating Course Progress](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-and-updating-course-progress)]  
+4. [[Managing Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#managing-notes)]  
+   - [[Adding a Note](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-a-note)]  
+   - [[Viewing or Searching Notes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-or-searching-notes)]  
+5. [[Vocabulary Management](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#vocabulary-management)]  
+   - [[Adding Vocabulary Entries](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#adding-vocabulary-entries)]  
+   - [[Viewing and Searching Vocabulary](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#viewing-and-searching-vocabulary)]  
+   - [[Taking Vocabulary Quizzes](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#taking-vocabulary-quizzes)]  
+6. [[Progress Summary (Dashboard)](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#progress-summary-dashboard)]  
+7. [[Troubleshooting & FAQs](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#troubleshooting--faqs)]
 
 ---
 

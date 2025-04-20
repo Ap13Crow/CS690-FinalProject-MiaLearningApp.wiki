@@ -1,4 +1,3 @@
-Below is an **example user documentation** in Markdown format for your GitHub Wiki. You can copy-paste this content into a new Wiki page (e.g., “User Documentation”) and adapt any details to match your final app behaviors or naming conventions.
 
 ---
 

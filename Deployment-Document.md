@@ -23,10 +23,11 @@ Look for .NETCoreApp 8.0 in the list.
 
 1. Open a Terminal/Command Prompt
 * Navigate to the directory where you extracted MiaLearningApp.dll and other files. For example:
-`**cd /path/to/MiaLearningApp-V2.0.0**` (or on Mac just use right click to "open in Terminal")
+`cd /path/to/MiaLearningApp-V2.0.0` 
+(or on Mac just use right click to "open in Terminal")
 2. Launch via CLI
 * Run the app with:
-`**dotnet LearningApp.dll**`
+`dotnet LearningApp.dll`
 
 ## Alternatives
 * You'll find a self-contained .exe file for Windows in the project folder "MiaLearningApp" and it's sub-folder "win-publish". Download this file to execute the application on a Windows system. 

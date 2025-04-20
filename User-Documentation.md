@@ -26,14 +26,12 @@ Welcome to the **Mia Learning App**! This console-based application helps users 
 ## Getting Started
 
 1. **Download and Install**  
-   - Follow the [[Deployment Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#)](#) (link to your “Deployment Instructions” wiki page) to unzip and run the `MiaLearningApp.dll` (or `.exe`).
+   - Follow the [[Deployment Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/Deployment-Document)] to download, unzip and run the `LearningApp.dll` or `LearningApp.exe`.
 
 2. **Launch the Application**  
    - Open a terminal or command prompt, navigate to the extracted folder, and run:
-     ```bash
-     dotnet MiaLearningApp.dll
-     ```
-   - On Windows, if you have a self-contained `.exe`, you can also double-click the `.exe` in some cases.
+     `dotnet LearningApp.dll`
+   - On Windows, if you have a self-contained `LearningApp.exe`, you can also double-click the `LearningApp.exe` in some cases.
 
 3. **Navigate the Console**  
    - You’ll see a main menu with numbered options. Type the **corresponding number** and press **Enter** to select.
@@ -45,7 +43,7 @@ Welcome to the **Mia Learning App**! This console-based application helps users 
 When you launch the app, you’ll see something like:
 
 ```
-=== Mia Learning App - Main Menu ===
+=== My Learning App - Main Menu ===
 1) View Courses and Progress
 2) Add a New Course
 3) Update Progress in a Course
@@ -55,7 +53,7 @@ When you launch the app, you’ll see something like:
 7) Exit
 ```
 
-Each option corresponds to a primary feature in Mia Learning App:
+Each option corresponds to a primary feature in the Learning App:
 
 - **1) View Courses and Progress**: Lists all courses and shows % completion.
 - **2) Add a New Course**: Create a new course entry with initial progress at 0%.

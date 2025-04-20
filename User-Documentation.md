@@ -1,7 +1,4 @@
 
----
-
-# Mia Learning App – User Documentation
 
 Welcome to the **Mia Learning App**! This console-based application helps users track courses, manage notes, store vocabulary, and quiz themselves on newly learned words. Below you’ll find everything you need to get started.
 

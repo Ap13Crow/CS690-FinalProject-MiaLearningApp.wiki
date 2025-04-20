@@ -155,7 +155,7 @@ This quick snapshot helps you track your overall learning progress at a glance.
 ## Troubleshooting & FAQs
 
 1. **App Won’t Launch / CLI Error**  
-   - Make sure **.NET 8.0** is installed, or you have the self-contained build. See [[Deployment Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#)](#) for details.
+   - Make sure **.NET 8.0** is installed, or you have the self-contained build. See [[Deployment Instructions](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/Deployment-Document)] for details.
 2. **SQLite Errors** (e.g., “no such table”)  
    - Possibly the database is out of sync with the code changes. Re-run migrations or delete the old `MiaLearning.db` if you can safely lose data. 
 3. **No Courses Found / No Vocab Found**  
@@ -163,7 +163,7 @@ This quick snapshot helps you track your overall learning progress at a glance.
 4. **Quiz Doesn’t Have Enough Words**  
    - If you request more quiz questions than available entries, the app will reduce the quiz length to the number of words you have.
 
-For additional support, file an issue in the [[GitHub repository](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/wiki/User-Documentation/_edit#)](#) or contact the developer team.
+For additional support, file an issue in the [[Issues Section](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues)] or contact the developer team.
 
 ---
 

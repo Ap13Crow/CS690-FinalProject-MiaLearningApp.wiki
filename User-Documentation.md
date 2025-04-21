@@ -249,3 +249,81 @@ Once saved, you return to the section menu.
 
 (Remark: The course is deleted in the manage courses and modules section of the main menu (option 1))
 
+
+---
+
+## 5) Managing Quizzes
+
+### Adding a Quiz
+
+1. Choose **5) Manage Quizzes** from the main menu.
+2. Select **1) Add Quiz**.
+3. Pick the course you want to associate the quiz with.
+4. Enter the **quiz title** and the **due date** in the format `yyyy-MM-dd`.
+5. A confirmation message will appear when the quiz is saved.
+
+### Removing a Quiz
+
+1. Choose **5) Manage Quizzes** from the main menu.
+2. Select **2) Remove Quiz**.
+3. Pick the course associated with the quiz.
+4. Select the quiz you wish to remove.
+5. Confirm the deletion when prompted.
+
+---
+
+## 6) Global Search
+
+1. Choose **6) Global Search** from the main menu.
+2. Enter a **keyword** to search across all courses, notes, vocabulary entries, and resources.
+3. The app will display a list of matching items categorized by their type.
+4. Select an item to view its details.
+
+---
+
+## 7) Progress Dashboard (Summery)
+
+Selecting **7) Progress Dashboard** from the main menu displays:
+
+- **Total Courses**: Number of courses you've added.
+- **Average Course Progress**: Average completion percentage across all courses.
+- **Total Notes**: Total number of notes across all courses.
+- **Total Vocabulary Entries**: Number of vocabulary entries you've added.
+- **Total Resources**: Number of resources linked to your courses.
+- **Upcoming Quizzes**: List of quizzes due soon.
+
+This summary provides a snapshot of your overall learning progress.
+
+---
+
+## 8) Exit
+
+This selection shut's the program down and for a restart you will have to rerun dotnet LearningApp.dll from the Terminal.
+
+---
+
+## Troubleshooting & FAQs
+
+1. **App Won’t Launch / CLI Error**
+   - Ensure [[.NET 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) is installed, or use the self-contained build provided in the `publish-win` folder.
+
+2. **SQLite Errors (e.g., “no such table”)**
+   - The database might be out of sync with the code changes. Consider deleting the old `MiaLearning.db` file if you can safely lose data, and the app will recreate it upon the next launch.
+
+3. **No Courses Found / No Vocabulary Found**
+   - You may be running a fresh database with no data. Simply add a course or vocabulary entries from the menu.
+
+4. **Quiz Doesn’t Have Enough Words**
+   - If you request more quiz questions than available entries, the app will reduce the quiz length to the number of words you have.
+
+5. **Console Beep Not Working**
+   - Some systems or terminal environments may not support the `Console.Beep()` function. If you don't hear a beep, consider checking your system settings or using a different terminal.
+
+For additional support, file an issue in the [[Issues Section](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues)](https://github.com/Ap13Crow/CS690-FinalProject-MiaLearningApp/issues) or contact the developer team.
+
+---
+
+**Enjoy using Mia Learning App!** If you encounter any problems or would like new features, feel free to open an issue or pull request on the GitHub repository.
+
+---
+

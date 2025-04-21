@@ -14,7 +14,7 @@ Download the executable called "LearningApp_v2.1.0.zip"
 unzip MiaLearningApp-v2.1.0.zip (or "extract all" on Windows)
 
 ### 3. Confirm .NET Runtime
-* If you’re doing a framework-dependent deployment, check that .NET 8.0 is installed:
+If you’re doing a framework-dependent deployment, check that .NET 8.0 is installed:
 `dotnet --list-runtimes`
 Look for .NETCoreApp 8.0 in the list.
 
